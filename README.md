@@ -1,2 +1,2 @@
-# Fitt-Nation-Gym.amroli2
+# Fitt-Nation-Gym.amroli
 Ai review for gym 
